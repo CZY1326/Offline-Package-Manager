@@ -6,7 +6,7 @@
 
 > 项目主页 / Project home: https://github.com/CZY1326/Offline-Package-Manager
 
-`Windows 10 / 11` · `Python 3.9+ (from source)` · `SQLite` · `single file, ~2000 lines / 单文件约 2000 行` · [`MIT`](LICENSE)
+![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&logoColor=white) ![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![single file · ~2000 lines / 单文件约 2000 行](https://img.shields.io/badge/single%20file-%7E2000%20lines-4B5563) [![MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 ![Files view (light)](screenshots/file-light.png)
 
